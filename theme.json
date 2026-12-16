@@ -187,8 +187,8 @@
     {
       "id": "return.closed",
       "properties": {},
-      "template": "email/product-return-received",
-      "title": "Return Item Received"
+      "template": "email/product-return-closed",
+      "title": "Return Closed"
     },
     {
       "id": "return.changed",
